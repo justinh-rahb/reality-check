@@ -1,0 +1,14 @@
+interface:
+  display_name: Reality Check
+  short_description: Assess ideas, find alternatives, challenge weak premises
+  default_prompt: Use $reality-check to assess whether this idea is worth pursuing,
+    check existing alternatives, and recommend the smallest useful next step.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
