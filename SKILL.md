@@ -1,13 +1,6 @@
 ---
 name: reality-check
-description: >
-  Assess whether an idea is worth pursuing before planning or implementing it.
-  Challenge weak premises, verify existing alternatives, compare reuse and upstream
-  contributions with new projects, and recommend the smallest useful solution.
-  Use for proposed projects, products, features, rewrites, forks, architecture or
-  dependency decisions; requests to sanity-check an idea or avoid reinventing the
-  wheel; and requests for candid feedback without flattery or yes-man behavior.
-  Keep routine fixes and clearly settled implementation tasks proportionate.
+description: Assess whether an idea is worth pursuing before planning or implementing it. Use for sanity checks, build-versus-buy decisions, rewrites, forks, new dependencies, and feature proposals. Challenge weak premises, check existing alternatives, and recommend the smallest useful next step.
 ---
 
 # Reality Check
